@@ -1,0 +1,125 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.AppleDouble
+.LSOverride
+Icon?
+*.icloud
+*~.nib
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Empaquetado / builds
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# Cachés y tests
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.ruff_cache/
+.pyre/
+.pytype/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.ipynb_checkpoints/
+
+# =========================
+# Configs de IDEs / editores
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iws
+*.iml
+out/
+
+# =========================
+# Herramientas de agentes / asistentes
+# =========================
+.commandcode/
+.claude/
+CLAUDE.local.md
+
+# =========================
+# Secretos / configuración local
+# =========================
+.env
+.env.*
+!.env.example
+config_local.json
+
+# =========================
+# Datasets, modelos y artefactos pesados
+# =========================
+datasets/
+models/
+resultados/
+salidas/
+runs/
+videos/
+vid/
+temp/
+checkpoints/
+logs/
+
+# Pesos / modelos
+*.keras
+*.h5
+*.hdf5
+*.tflite
+*.pb
+*.onnx
+*.pt
+*.pth
+*.caffemodel
+*.task
+*.weights
+
+# Datasets / archivos comprimidos
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.part
+
+# Videos
+*.mp4
+*.mov
+*.avi
+*.mkv

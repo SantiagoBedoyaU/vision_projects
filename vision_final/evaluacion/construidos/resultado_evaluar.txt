@@ -1,0 +1,5 @@
+ausente       12/12 = 100%   demora extra maxima: 0.00 s
+mirada        0/12 = 0%   demora extra maxima: nan s
+celular       3/12 = 25%   demora extra maxima: 0.00 s
+microsueno    0/12 = 0%   demora extra maxima: nan s
+Falsas alarmas: 10  (8.29 cada 5 min)

@@ -1,0 +1,10 @@
+[project]
+name = "detect-changes"
+version = "0.1.0"
+description = "Real-time camera change detection with facial gesture recognition"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "opencv-python>=4.10.0",
+    "numpy>=1.26.0",
+]

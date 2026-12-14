@@ -1,0 +1,45 @@
+fuente: 0                 # 0, 1, 2 = camara; ruta "videos/prueba.mp4"; o URL "http://IP:4747/video" / "rtsp://IP:554/..."
+espejo: false             # true para ver la imagen como en un espejo
+zona_conductor: [0.0, 0.0, 1.0, 1.0]   # x1, y1, x2, y2 en proporcion de la imagen
+
+modelos:
+  yolo: models/yolo26n.pt
+  rostro: models/face_landmarker.task
+  cinturon: models/cinturon.pt
+
+confianza:
+  persona: 0.50
+  celular: 0.35
+  bebida: 0.45
+  cinturon: 0.70
+
+umbrales:
+  ojo_cerrado: 0.50       # parpadeo de 0 a 1, en ambos ojos
+  boca_abierta: 0.60      # apertura de mandibula de 0 a 1
+  giro_grados: 25         # mirada a un lado
+  cabeceo_grados: 18      # cabeza caida
+  signo_cabeceo: 1        # cambiar a -1 si al bajar la cabeza el valor disminuye
+
+tolerancia_s: 0.5         # fallos cortos que no reinician el contador
+rearme_s: 1.0             # tiempo sin la condicion para volver a alertar
+calibracion_s: 5
+
+eventos:
+  celular:      {duracion: 1.0, puntos: 25, mensaje: "Deja el celular"}
+  microsueno:   {duracion: 2.0, puntos: 40, mensaje: "Despierta, microsueño detectado"}
+  bostezo:      {duracion: 1.5, puntos: 10, mensaje: "Señal de cansancio"}
+  mirada:       {duracion: 3.0, puntos: 15, mensaje: "Mira la vía"}
+  cabeceo:      {duracion: 1.5, puntos: 30, mensaje: "Cuidado, estás cabeceando"}
+  bebida:       {duracion: 2.0, puntos: 10, mensaje: "Atención a la vía"}
+  ausente:      {duracion: 3.0, puntos: 15, mensaje: "Conductor no detectado"}
+  sin_cinturon: {duracion: 3.0, puntos: 20, mensaje: "Abróchate el cinturón"}
+
+rendimiento:             # 1 = comportamiento anterior (todo en cada fotograma)
+  yolo_cada: 1            # YOLO cada N fotogramas (2 pierde las 2 bebidas del clip de 20 s); 1 = todos
+  cinturon_cada: 5        # clasificador de cinturon cada N fotogramas (con persona); 10 daba un sin_cinturon extra en el demo
+  # imgsz: 480           # opcional: tamano de entrada de YOLO (480 pierde las bebidas del clip); sin la clave = 640
+
+riesgo_bajada_por_s: 2.0  # puntos que baja el riesgo conduciendo bien
+voz: true
+sonido: true
+salida: salidas

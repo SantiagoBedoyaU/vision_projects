@@ -1,0 +1,5 @@
+ultralytics==8.4.227
+mediapipe==1.2.3
+numpy==2.5.5
+PyYAML==6.0.4
+pytest==9.2.0

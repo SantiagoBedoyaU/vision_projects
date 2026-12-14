@@ -1,0 +1,39 @@
+{
+  "umbral_hamming": 8,
+  "n_test": 85,
+  "n_con_fuga": 2,
+  "excluir_test": [
+    "images-61-_jpg.rf.dd2bf630a012ecac0f0ebe1fe5c8fcc2.jpg",
+    "images-86-_jpg.rf.2de8ccf8fccf3fd1e2fb485136ed9e28.jpg"
+  ],
+  "detalle": [
+    {
+      "test": "images-61-_jpg.rf.dd2bf630a012ecac0f0ebe1fe5c8fcc2.jpg",
+      "coincidencias": [
+        {
+          "tipo": "torso_train",
+          "con": "real_images-44-_jpg.rf.1ab0fb74ee5a07da610767fe34b87d76.jpg",
+          "hamming": 4,
+          "md5_igual": false
+        },
+        {
+          "tipo": "foto_valid",
+          "con": "images-44-_jpg.rf.1ab0fb74ee5a07da610767fe34b87d76.jpg",
+          "hamming": 0,
+          "md5_igual": false
+        }
+      ]
+    },
+    {
+      "test": "images-86-_jpg.rf.2de8ccf8fccf3fd1e2fb485136ed9e28.jpg",
+      "coincidencias": [
+        {
+          "tipo": "foto_valid",
+          "con": "r60_0_653_334_w1200_h678_fmax_jpg.rf.e7a7778013fc7313eddf44f669fa3f64.jpg",
+          "hamming": 0,
+          "md5_igual": false
+        }
+      ]
+    }
+  ]
+}

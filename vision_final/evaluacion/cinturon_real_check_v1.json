@@ -1,0 +1,29 @@
+{
+  "advertencia": "Solo fotos reales POSITIVAS (con cinturón): mide la tasa de falsas 'sin cinturón'; sin negativos reales no se mide la sensibilidad. Dominio distinto del entrenamiento (sintético IA). videos construidos con imágenes fijas; no sustituyen la evaluación §12",
+  "n": 264,
+  "conteos": {
+    "false_correcto_con_cinturon": 111,
+    "true_falsa_sin_cinturon": 62,
+    "none_no_determinado": 91
+  },
+  "pct": {
+    "false_correcto_con_cinturon": 42.0,
+    "true_falsa_sin_cinturon": 23.5,
+    "none_no_determinado": 34.5
+  },
+  "pct_falsa_alarma_sobre_determinados": 35.8,
+  "por_particion": {
+    "test": {
+      "false_correcto_con_cinturon": 36,
+      "true_falsa_sin_cinturon": 20,
+      "none_no_determinado": 29,
+      "n": 85
+    },
+    "valid": {
+      "false_correcto_con_cinturon": 75,
+      "true_falsa_sin_cinturon": 42,
+      "none_no_determinado": 62,
+      "n": 179
+    }
+  }
+}

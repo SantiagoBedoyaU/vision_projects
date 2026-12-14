@@ -1,0 +1,21 @@
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/agent-memory-local/
+.env
+.env.*
+!.env.example
+.venv/
+salidas/
+runs/
+__pycache__/
+# datasets grandes: se publican como assets del Release 'datasets-v1' (ver README)
+datasets/cinturon_hf_v2/
+datasets/mendeley_driver_risk/driver_risk_behavior.zip
+datasets/**/*.cache
+*.part
+salidas/tmp/
+# modelos y videos pequenos SI se versionan
+
+.DS_Store
+guion.md
+.commandcode

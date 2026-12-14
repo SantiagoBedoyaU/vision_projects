@@ -1,0 +1,52 @@
+{
+  "aviso": "Métricas sobre imágenes sintéticas (IA); no demuestran funcionamiento en montaje real.",
+  "epocas_efectivas": 26,
+  "n_por_particion": {
+    "train": {
+      "con_cinturon": 1049,
+      "sin_cinturon": 700
+    },
+    "val": {
+      "con_cinturon": 225,
+      "sin_cinturon": 148
+    },
+    "test": {
+      "con_cinturon": 223,
+      "sin_cinturon": 150
+    }
+  },
+  "top1_val": 0.9865951538085938,
+  "test": {
+    "top1": 0.9839142091152815,
+    "precision_sin_cinturon": 0.9736842105263158,
+    "sensibilidad_sin_cinturon": 0.9866666666666667,
+    "matriz_confusion": {
+      "orden_clases": [
+        "con_cinturon",
+        "sin_cinturon"
+      ],
+      "filas": "real",
+      "columnas": "predicho",
+      "matriz": [
+        [
+          219,
+          4
+        ],
+        [
+          2,
+          148
+        ]
+      ]
+    },
+    "n_por_clase_test": {
+      "con_cinturon": 223,
+      "sin_cinturon": 150
+    },
+    "n_test": 373,
+    "indices_modelo": {
+      "0": "con_cinturon",
+      "1": "sin_cinturon"
+    }
+  },
+  "run": "runs/cinturon"
+}

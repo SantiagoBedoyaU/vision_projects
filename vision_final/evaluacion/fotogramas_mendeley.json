@@ -1,0 +1,53 @@
+{
+  "advertencia": "imágenes fijas de Mendeley (cámara lateral, rostros reales sin anonimizar); giro con base 0 sin calibración; umbrales del config sin tocar; solo imágenes con una sola clase; videos construidos con imágenes fijas; no sustituyen la evaluación §12",
+  "umbrales": {
+    "ojo_cerrado": 0.5,
+    "giro_grados": 25,
+    "confianza_celular": 0.35
+  },
+  "total_imagenes": 1232,
+  "imagenes_con_varias_clases_excluidas": 129,
+  "por_clase": {
+    "neutral": {
+      "n": 418,
+      "n_celular_detectado": 2,
+      "pct_celular_detectado": 0.5,
+      "n_rostro": 119,
+      "pct_rostro": 28.5,
+      "giro_abs_mediana": 37.9
+    },
+    "microsueno": {
+      "n": 200,
+      "n_celular_detectado": 0,
+      "pct_celular_detectado": 0.0,
+      "n_rostro": 16,
+      "pct_rostro": 8.0,
+      "n_parpadeo_mayor_umbral": 1,
+      "pct_parpadeo_mayor_umbral_con_rostro": 6.2,
+      "giro_abs_mediana": 31.8
+    },
+    "distraccion": {
+      "n": 279,
+      "n_celular_detectado": 2,
+      "pct_celular_detectado": 0.7,
+      "n_rostro": 116,
+      "pct_rostro": 41.6,
+      "n_giro_mayor_umbral": 40,
+      "pct_giro_mayor_umbral_con_rostro": 34.5,
+      "giro_abs_mediana": 17.2
+    },
+    "uso_celular": {
+      "n": 206,
+      "n_celular_detectado": 37,
+      "pct_celular_detectado": 18.0,
+      "n_rostro": 49,
+      "pct_rostro": 23.8,
+      "giro_abs_mediana": 37.0
+    }
+  },
+  "celular_falsos_positivos_otras_clases": {
+    "n": 897,
+    "detectados": 4,
+    "pct": 0.4
+  }
+}
